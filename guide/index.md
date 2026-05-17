@@ -1,0 +1,147 @@
+---
+url: https://www.writethedocs.org/guide/
+scraped_via: context.dev /web/scrape/markdown
+---
+
+# Software documentation guide[¶](https://www.writethedocs.org/#software-documentation-guide 'Link to this heading')
+
+This guide gathers the collective wisdom of the Write the Docs community around best practices for creating software documentation and technical writing. The guide originally started for developers to understand and explain documentation to each other. Since then, the focus and community of Write the Docs has expanded.
+
+**This is a living, breathing guide.** If you’d like to contribute, take a look at the [guidelines for contributing to the guide](https://www.writethedocs.org/contributing/).
+
+## How to start writing technical documentation[¶](https://www.writethedocs.org/#how-to-start-writing-technical-documentation 'Link to this heading')
+
+- [How to write software documentation](https://www.writethedocs.org/writing/beginners-guide-to-docs/)
+ - [Why write software documentation?](https://www.writethedocs.org/writing/beginners-guide-to-docs/#why-write-software-documentation)
+ - [What to include in software documentation](https://www.writethedocs.org/writing/beginners-guide-to-docs/#what-to-include-in-software-documentation)
+ - [Next steps for software documentation](https://www.writethedocs.org/writing/beginners-guide-to-docs/#next-steps-for-software-documentation)
+ - [Tools for writing software documentation](https://www.writethedocs.org/writing/beginners-guide-to-docs/#tools-for-writing-software-documentation)
+- [Getting started: documentation best practices for developers](https://www.writethedocs.org/starting/)
+ - [Writing documentation as an open-source developer](https://www.writethedocs.org/starting/#writing-documentation-as-an-open-source-developer)
+ - [Justifying documentation as a developer at a company](https://www.writethedocs.org/starting/#justifying-documentation-as-a-developer-at-a-company)
+- [Building documentation mindshare in a company](https://www.writethedocs.org/writing/mindshare/)
+ - [State the problem](https://www.writethedocs.org/writing/mindshare/#state-the-problem)
+ - [Start in engineering](https://www.writethedocs.org/writing/mindshare/#start-in-engineering)
+ - [Gather input](https://www.writethedocs.org/writing/mindshare/#gather-input)
+ - [Build a taxonomy](https://www.writethedocs.org/writing/mindshare/#build-a-taxonomy)
+ - [Make it easy](https://www.writethedocs.org/writing/mindshare/#make-it-easy)
+ - [Have regular meetings throughout the process](https://www.writethedocs.org/writing/mindshare/#have-regular-meetings-throughout-the-process)
+- [Documentation principles](https://www.writethedocs.org/writing/docs-principles/)
+ - [General documentation principles](https://www.writethedocs.org/writing/docs-principles/#general-documentation-principles)
+ - [Principles for great content](https://www.writethedocs.org/writing/docs-principles/#principles-for-great-content)
+ - [Principles for content sources](https://www.writethedocs.org/writing/docs-principles/#principles-for-content-sources)
+ - [Principles for publications](https://www.writethedocs.org/writing/docs-principles/#principles-for-publications)
+ - [Principles for the body of publications](https://www.writethedocs.org/writing/docs-principles/#principles-for-the-body-of-publications)
+- [Conquering imposter syndrome](https://www.writethedocs.org/imposter/)
+ - [“Anyone can write”](https://www.writethedocs.org/imposter/#anyone-can-write)
+ - [Perspective](https://www.writethedocs.org/imposter/#perspective)
+ - [Complex information and user context](https://www.writethedocs.org/imposter/#complex-information-and-user-context)
+ - [Dealing with knowledge gaps](https://www.writethedocs.org/imposter/#dealing-with-knowledge-gaps)
+ - [Documentation as a part of the product](https://www.writethedocs.org/imposter/#documentation-as-a-part-of-the-product)
+
+## Resources for creating documentation[¶](https://www.writethedocs.org/#resources-for-creating-documentation 'Link to this heading')
+
+- [Style Guides](https://www.writethedocs.org/writing/style-guides/)
+ - [Structure of this page](https://www.writethedocs.org/writing/style-guides/#structure-of-this-page)
+ - [Write your own style guide?](https://www.writethedocs.org/writing/style-guides/#write-your-own-style-guide)
+ - [Traditional writing style guide resources](https://www.writethedocs.org/writing/style-guides/#traditional-writing-style-guide-resources)
+ - [Sample writing guides](https://www.writethedocs.org/writing/style-guides/#sample-writing-guides)
+ - [Thinking about accessibility and bias](https://www.writethedocs.org/writing/style-guides/#thinking-about-accessibility-and-bias)
+ - [Developer documentation and APIs](https://www.writethedocs.org/writing/style-guides/#developer-documentation-and-apis)
+ - [Command line resources](https://www.writethedocs.org/writing/style-guides/#command-line-resources)
+ - [Content guidelines](https://www.writethedocs.org/writing/style-guides/#content-guidelines)
+- [Accessibility guidelines: for writing and beyond](https://www.writethedocs.org/writing/accessibility/)
+ - [Good introductions to accessibility](https://www.writethedocs.org/writing/accessibility/#good-introductions-to-accessibility)
+ - [More resources](https://www.writethedocs.org/writing/accessibility/#more-resources)
+ - [Exhaustive resources for web accessibility](https://www.writethedocs.org/writing/accessibility/#exhaustive-resources-for-web-accessibility)
+ - [Relevant talks from Write the Docs:](https://www.writethedocs.org/writing/accessibility/#relevant-talks-from-write-the-docs)
+- [Reducing bias in your writing](https://www.writethedocs.org/writing/reducing-bias/)
+ - [Providing inclusive example names](https://www.writethedocs.org/writing/reducing-bias/#providing-inclusive-example-names)
+- [Producing documentation inside a Support team](https://www.writethedocs.org/writing/support-team/)
+ - [Advantages of working as a tech writer and support agent](https://www.writethedocs.org/writing/support-team/#advantages-of-working-as-a-tech-writer-and-support-agent)
+ - [Tips for support agents wanting to start writing technical documentation](https://www.writethedocs.org/writing/support-team/#tips-for-support-agents-wanting-to-start-writing-technical-documentation)
+ - [Tips for tech writers wanting to start in support](https://www.writethedocs.org/writing/support-team/#tips-for-tech-writers-wanting-to-start-in-support)
+ - [Tips for tech writers who want to work in their own role within support](https://www.writethedocs.org/writing/support-team/#tips-for-tech-writers-who-want-to-work-in-their-own-role-within-support)
+- [UX writing](https://www.writethedocs.org/ux-writing/)
+ - [Videos](https://www.writethedocs.org/ux-writing/#videos)
+ - [Websites and blogs](https://www.writethedocs.org/ux-writing/#websites-and-blogs)
+ - [Podcast](https://www.writethedocs.org/ux-writing/#podcast)
+ - [Books](https://www.writethedocs.org/ux-writing/#books)
+ - [Online courses](https://www.writethedocs.org/ux-writing/#online-courses)
+
+## Approaches to creating documentation[¶](https://www.writethedocs.org/#approaches-to-creating-documentation 'Link to this heading')
+
+- [Docs as Code](https://www.writethedocs.org/docs-as-code/)
+ - [_Docs as Code_ at Write the Docs](https://www.writethedocs.org/docs-as-code/#docs-as-code-at-write-the-docs)
+ - [_Docs as Code_ at other conferences, video casts and articles](https://www.writethedocs.org/docs-as-code/#docs-as-code-at-other-conferences-video-casts-and-articles)
+- [DocOps](https://www.writethedocs.org/doc-ops/)
+ - [What is DocOps, anyway?](https://www.writethedocs.org/doc-ops/#what-is-docops-anyway)
+ - [Who practices DocOps?](https://www.writethedocs.org/doc-ops/#who-practices-docops)
+ - [DocOps resources](https://www.writethedocs.org/doc-ops/#docops-resources)
+
+## Understanding markup languages[¶](https://www.writethedocs.org/#understanding-markup-languages 'Link to this heading')
+
+- [Introduction to Markdown](https://www.writethedocs.org/writing/markdown/)
+ - [What is Markdown?](https://www.writethedocs.org/writing/markdown/#what-is-markdown)
+ - [Why use Markdown?](https://www.writethedocs.org/writing/markdown/#why-use-markdown)
+ - [How to use Markdown](https://www.writethedocs.org/writing/markdown/#how-to-use-markdown)
+- [Introduction to reStructuredText](https://www.writethedocs.org/writing/reStructuredText/)
+ - [What is reStructuredText?](https://www.writethedocs.org/writing/reStructuredText/#what-is-restructuredtext)
+ - [Why use reStructuredText?](https://www.writethedocs.org/writing/reStructuredText/#why-use-restructuredtext)
+ - [How to use reStructuredText](https://www.writethedocs.org/writing/reStructuredText/#how-to-use-restructuredtext)
+ - [Resources](https://www.writethedocs.org/writing/reStructuredText/#resources)
+- [Introduction to XML](https://www.writethedocs.org/writing/xml/)
+ - [What is XML?](https://www.writethedocs.org/writing/xml/#what-is-xml)
+ - [Why use XML?](https://www.writethedocs.org/writing/xml/#why-use-xml)
+ - [How to use XML](https://www.writethedocs.org/writing/xml/#how-to-use-xml)
+ - [Resources](https://www.writethedocs.org/writing/xml/#resources)
+- [Introduction to AsciiDoc](https://www.writethedocs.org/writing/asciidoc/)
+ - [What is AsciiDoc?](https://www.writethedocs.org/writing/asciidoc/#what-is-asciidoc)
+ - [Why use AsciiDoc?](https://www.writethedocs.org/writing/asciidoc/#why-use-asciidoc)
+ - [How to use AsciiDoc?](https://www.writethedocs.org/writing/asciidoc/#how-to-use-asciidoc)
+ - [Resources](https://www.writethedocs.org/writing/asciidoc/#resources)
+
+## Documentation tools[¶](https://www.writethedocs.org/#documentation-tools 'Link to this heading')
+
+- [Choosing tools for documentation](https://www.writethedocs.org/choosing-tools/)
+ - [Questions to ask](https://www.writethedocs.org/choosing-tools/#questions-to-ask)
+ - [Considerations and “gotchas”](https://www.writethedocs.org/choosing-tools/#considerations-and-gotchas)
+- [Tools for documentation writing](https://www.writethedocs.org/tools/)
+ - [Sphinx](https://www.writethedocs.org/tools/#sphinx)
+ - [Other documentation tools](https://www.writethedocs.org/tools/#other-documentation-tools)
+ - [Testing and quality](https://www.writethedocs.org/tools/#testing-and-quality)
+- [Search engine optimization (SEO) for documentation](https://www.writethedocs.org/seo/)
+ - [What is search engine optimization?](https://www.writethedocs.org/seo/#what-is-search-engine-optimization)
+ - [SEO for documentation](https://www.writethedocs.org/seo/#seo-for-documentation)
+ - [SEO resources](https://www.writethedocs.org/seo/#seo-resources)
+
+## How to write API documentation[¶](https://www.writethedocs.org/#how-to-write-api-documentation 'Link to this heading')
+
+- [API documentation tools](https://www.writethedocs.org/api/api-documentation-tools/)
+ - [Apiary](https://www.writethedocs.org/api/api-documentation-tools/#apiary)
+ - [API Blueprint](https://www.writethedocs.org/api/api-documentation-tools/#api-blueprint)
+ - [Testing API docs](https://www.writethedocs.org/api/api-documentation-tools/#testing-api-docs)
+
+## Contributing to Write the Docs[¶](https://www.writethedocs.org/#contributing-to-write-the-docs 'Link to this heading')
+
+- [About Write the Docs](https://www.writethedocs.org/about/)
+ - [Vision](https://www.writethedocs.org/about/vision/)
+ - [Interesting approaches to documentation](https://www.writethedocs.org/about/alternatives/)
+ - [Documentation community](https://www.writethedocs.org/about/community/)
+- [Contributing to the Write the Docs guide](https://www.writethedocs.org/contributing/)
+ - [How to contribute](https://www.writethedocs.org/contributing/#how-to-contribute)
+ - [What to contribute](https://www.writethedocs.org/contributing/#what-to-contribute)
+ - [Contribution guidelines](https://www.writethedocs.org/contributing/#contribution-guidelines)
+ - [Editing a single guide via the GitHub UI](https://www.writethedocs.org/contributing/#editing-a-single-guide-via-the-github-ui)
+ - [Updating a guide via a pull request](https://www.writethedocs.org/contributing/#updating-a-guide-via-a-pull-request)
+ - [Community](https://www.writethedocs.org/contributing/#community)
+
+## Write the Docs resources[¶](https://www.writethedocs.org/#write-the-docs-resources 'Link to this heading')
+
+- [WTD Slack Network](https://www.writethedocs.org/slack/)
+ 
+- [WTD Newsletters](https://www.writethedocs.org/newsletter/)
+ 
+- Twitter: [http://twitter.com/writethedocs](http://twitter.com/writethedocs)
+ 
+- Issues & feature requests: [https://github.com/writethedocs/docs/issues](https://github.com/writethedocs/docs/issues)

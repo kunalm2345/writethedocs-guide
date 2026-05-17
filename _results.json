@@ -1,0 +1,254 @@
+[
+  {
+    "url": "https://www.writethedocs.org/guide/",
+    "ok": true,
+    "file": "guide/index.md",
+    "chars": 12554,
+    "error": null
+  },
+  {
+    "url": "https://www.writethedocs.org/conf/berlin/2026/cfp/",
+    "ok": true,
+    "file": "conf/berlin/2026/cfp/index.md",
+    "chars": 11816,
+    "error": null
+  },
+  {
+    "url": "https://www.writethedocs.org/guide/writing/beginners-guide-to-docs/",
+    "ok": true,
+    "file": "guide/writing/beginners-guide-to-docs/index.md",
+    "chars": 8497,
+    "error": null
+  },
+  {
+    "url": "https://www.writethedocs.org/guide/starting/",
+    "ok": true,
+    "file": "guide/starting/index.md",
+    "chars": 1425,
+    "error": null
+  },
+  {
+    "url": "https://www.writethedocs.org/guide/writing/mindshare/",
+    "ok": true,
+    "file": "guide/writing/mindshare/index.md",
+    "chars": 3750,
+    "error": null
+  },
+  {
+    "url": "https://www.writethedocs.org/guide/writing/docs-principles/",
+    "ok": true,
+    "file": "guide/writing/docs-principles/index.md",
+    "chars": 14966,
+    "error": null
+  },
+  {
+    "url": "https://www.writethedocs.org/guide/imposter/",
+    "ok": true,
+    "file": "guide/imposter/index.md",
+    "chars": 6364,
+    "error": null
+  },
+  {
+    "url": "https://www.writethedocs.org/guide/writing/style-guides/",
+    "ok": true,
+    "file": "guide/writing/style-guides/index.md",
+    "chars": 18096,
+    "error": null
+  },
+  {
+    "url": "https://www.writethedocs.org/guide/writing/accessibility/",
+    "ok": true,
+    "file": "guide/writing/accessibility/index.md",
+    "chars": 3681,
+    "error": null
+  },
+  {
+    "url": "https://www.writethedocs.org/guide/writing/reducing-bias/",
+    "ok": true,
+    "file": "guide/writing/reducing-bias/index.md",
+    "chars": 2660,
+    "error": null
+  },
+  {
+    "url": "https://www.writethedocs.org/guide/writing/support-team/",
+    "ok": true,
+    "file": "guide/writing/support-team/index.md",
+    "chars": 7946,
+    "error": null
+  },
+  {
+    "url": "https://www.writethedocs.org/guide/ux-writing/",
+    "ok": true,
+    "file": "guide/ux-writing/index.md",
+    "chars": 2697,
+    "error": null
+  },
+  {
+    "url": "https://www.writethedocs.org/guide/docs-as-code/",
+    "ok": true,
+    "file": "guide/docs-as-code/index.md",
+    "chars": 5504,
+    "error": null
+  },
+  {
+    "url": "https://www.writethedocs.org/guide/doc-ops/",
+    "ok": true,
+    "file": "guide/doc-ops/index.md",
+    "chars": 3531,
+    "error": null
+  },
+  {
+    "url": "https://www.writethedocs.org/guide/writing/markdown/",
+    "ok": true,
+    "file": "guide/writing/markdown/index.md",
+    "chars": 6349,
+    "error": null
+  },
+  {
+    "url": "https://www.writethedocs.org/guide/writing/reStructuredText/",
+    "ok": true,
+    "file": "guide/writing/reStructuredText/index.md",
+    "chars": 4651,
+    "error": null
+  },
+  {
+    "url": "https://www.writethedocs.org/guide/writing/xml/",
+    "ok": true,
+    "file": "guide/writing/xml/index.md",
+    "chars": 2740,
+    "error": null
+  },
+  {
+    "url": "https://www.writethedocs.org/guide/writing/asciidoc/",
+    "ok": true,
+    "file": "guide/writing/asciidoc/index.md",
+    "chars": 8460,
+    "error": null
+  },
+  {
+    "url": "https://www.writethedocs.org/guide/choosing-tools/",
+    "ok": true,
+    "file": "guide/choosing-tools/index.md",
+    "chars": 5057,
+    "error": null
+  },
+  {
+    "url": "https://www.writethedocs.org/guide/tools/",
+    "ok": true,
+    "file": "guide/tools/index.md",
+    "chars": 3844,
+    "error": null
+  },
+  {
+    "url": "https://www.writethedocs.org/guide/seo/",
+    "ok": true,
+    "file": "guide/seo/index.md",
+    "chars": 3419,
+    "error": null
+  },
+  {
+    "url": "https://www.writethedocs.org/guide/api/api-documentation-tools/",
+    "ok": true,
+    "file": "guide/api/api-documentation-tools/index.md",
+    "chars": 4067,
+    "error": null
+  },
+  {
+    "url": "https://www.writethedocs.org/guide/about/",
+    "ok": true,
+    "file": "guide/about/index.md",
+    "chars": 561,
+    "error": null
+  },
+  {
+    "url": "https://www.writethedocs.org/guide/about/vision/",
+    "ok": true,
+    "file": "guide/about/vision/index.md",
+    "chars": 1556,
+    "error": null
+  },
+  {
+    "url": "https://www.writethedocs.org/guide/about/alternatives/",
+    "ok": true,
+    "file": "guide/about/alternatives/index.md",
+    "chars": 860,
+    "error": null
+  },
+  {
+    "url": "https://www.writethedocs.org/guide/about/community/",
+    "ok": true,
+    "file": "guide/about/community/index.md",
+    "chars": 1189,
+    "error": null
+  },
+  {
+    "url": "https://www.writethedocs.org/guide/contributing/",
+    "ok": true,
+    "file": "guide/contributing/index.md",
+    "chars": 7312,
+    "error": null
+  },
+  {
+    "url": "https://www.writethedocs.org/slack/",
+    "ok": true,
+    "file": "slack/index.md",
+    "chars": 23846,
+    "error": null
+  },
+  {
+    "url": "https://www.writethedocs.org/newsletter/",
+    "ok": true,
+    "file": "newsletter/index.md",
+    "chars": 2051,
+    "error": null
+  },
+  {
+    "url": "https://www.writethedocs.org/surveys/",
+    "ok": true,
+    "file": "surveys/index.md",
+    "chars": 1660,
+    "error": null
+  },
+  {
+    "url": "https://www.writethedocs.org/book-club/",
+    "ok": true,
+    "file": "book-club/index.md",
+    "chars": 3917,
+    "error": null
+  },
+  {
+    "url": "https://www.writethedocs.org/hiring-guide/",
+    "ok": true,
+    "file": "hiring-guide/index.md",
+    "chars": 7114,
+    "error": null
+  },
+  {
+    "url": "https://www.writethedocs.org/about/stay-connected/",
+    "ok": true,
+    "file": "about/stay-connected/index.md",
+    "chars": 2243,
+    "error": null
+  },
+  {
+    "url": "https://www.writethedocs.org/about/about-the-org/",
+    "ok": true,
+    "file": "about/about-the-org/index.md",
+    "chars": 1661,
+    "error": null
+  },
+  {
+    "url": "https://www.writethedocs.org/about/events-activities/",
+    "ok": true,
+    "file": "about/events-activities/index.md",
+    "chars": 1642,
+    "error": null
+  },
+  {
+    "url": "https://www.writethedocs.org/about/learning-resources/",
+    "ok": true,
+    "file": "about/learning-resources/index.md",
+    "chars": 3027,
+    "error": null
+  }
+]
